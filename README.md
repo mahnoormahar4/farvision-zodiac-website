@@ -6,7 +6,7 @@ This was my first web development project, created during my first semester in t
 
 ## 🌐 Live Demo
 
-[View the live site](#) <!-- Add your GitHub Pages link here after enabling it in repo Settings → Pages -->
+[View the live site] https://mahnoormahar4.github.io/farvision-zodiac-website/ 
 
 ## ✨ Features
 
