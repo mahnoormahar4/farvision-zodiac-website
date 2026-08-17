@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> FarVision </title>
+<link href="css/style.css" type="text/css" rel="stylesheet"/>
+</head>
+<style>
+body {
+background-image:
+url('images/background.jpg');
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+nav ul ul{
+position: absolute;
+visibility: hidden;
+}
+nav ul ul a{
+color: indigo;
+}
+nav ul ul a:hover {
+color: orchid;
+}
+nav ul li:hover >ul{
+visibility: visible;
+}
+nav ul ul li{
+float: none;
+margin-left:0px;
+margin-right: 0px;
+}
+footer{
+margin-top: 45%;
+padding: 14px;
+text-align: center;
+font-style: italic;
+background-color: orchid;
+color: white;
+position: absolute;
+width:100%;
+}
+marquee{
+direction: up ;
+behavior: scroll;
+margin-top: 2%;
+height: 83%;
+width: 93%;
+color: navy;
+padding: 4px;
+font-size: 10px;
+scrolldelay:0;
+loop:infinite;
+hspace: 10%;
+vspace: 10%;
+}
+.eventimg{
+height: 40%;
+width: 60%;
+margin-left: 4px;
+}
+.links{
+font-size: 33px;
+color: orchid;
+}
+.home{
+height: 80%;
+width: 63%;
+float: left;
+margin-top: 2%;
+background-color:rgb(255, 255, 255, 0);
+border: none;
+}
+.insidehome{
+height: 18%;
+width: 50%;
+margin-top: 23%;
+margin-bottom: 23%;
+margin-left: 25%;
+background-color:rgb(255, 255, 255, 0);
+border: none;
+}
+.homelogo{
+font-size: 70px;
+color: indigo;
+text-shadow: 10px 11px 12px darkblue;
+background-color:rgb(255, 255, 255, 0);
+}
+</style>
+<body>
+<nav>
+<ul>
+<li><a href="index.html"> Home </a></li>
+<li><a href="zodiac-signs.html"> Zodiac signs</a>
+ <ul>
+  <li><a href="aries.html"> ARIES </a></li>
+  <li><a href="taurus.html"> TAURUS </a></li>
+  <li><a href="gemini.html"> GEMINI </a></li>
+  <li><a href="cancer.html"> CANCER </a></li>
+  <li><a href="leo.html"> LEO </a></li>
+  <li><a href="virgo.html"> VIRGO </a></li>
+  <li><a href="libra.html"> LIBRA </a></li>
+  <li><a href="scorpio.html"> SCORPIO </a></li>
+  <li><a href="sagittarius.html"> SAGGITARIUS </a></li>
+  <li><a href="capricorn.html"> CAPRICON </a></li>
+  <li><a href="aquarius.html"> AQUARIUS </a></li>
+  <li><a href="pisces.html"> PISCES </a></li>
+</ul>
+</li>
+<li><a href="zodiac-calendar.html"> Zodiac Calender </a></li>
+<li><a href="general-information.html"> General Information </a></li>
+<li><a href="about.html"> About Us </a></li>
+<li><a href="astrology.html"> Astrology </a></li>
+</ul>
+</nav>
+<div class="eventdiv">
+<h1> Events </h1>
+<marquee direction="up"
+scrollamount="9">
+<h2> Upcoming Event </h2>
+<img src="images/event-upcoming.jpg"/ class="eventimg">
+<p> You can join us on our facebook page. Following link will take you to our facebook page.<br><br>
+<img src="images/event-facebook.jpg"/ class="eventimg"> <br><br>
+<span class="links">FACEBOOK</span> </p>
+<p> You can join us on our Instagram Account. Following link will take you to our Instagram Account.<br><br> 
+<span class="links">INSTAGRAM</span> </p>
+<p> Follow us on Twitter for latest updates. Following link will take you to our Twitter account. <br><br>
+<span class="links">TWITTER</span> </p>
+<p> You can also find us on Linkedin. Following link will take you to our Linkedin Account. <br><br>
+<span class="links">LINKEDIN</span></p>
+</marquee>
+</div>
+<div class="home">
+<div class="insidehome">
+ <h1 class="homelogo"> FAR VISION </h1> 
+</div>
+</div>
+</body>
+<footer> <b> Farvision.com</b></footer>
+</html>

@@ -1,0 +1,163 @@
+nav{
+margin: 8px 2px;
+padding: 4px;
+overflow: hidden;
+}
+nav ul{
+list-style-type: none;
+margin: 4px;
+padding: 6px;
+display: flex;
+}
+nav li{
+display: inline-block;
+margin-left: 44px;
+margin-right: 44px;
+font-size: 20px;
+}
+nav a{
+color: white;
+text-align: center;
+display: block;
+padding: 10px 10px;
+text-decoration: none;
+}
+a:hover{
+color: indigo;
+}
+h1{
+margin: 12px 4px;
+background-color: orchid;
+color: white;
+font-style: italic;
+font-weight: bold;
+text-align: center;
+padding: 8px;
+}
+h2{
+color:Navy;
+font-style: italic;
+font-weight: bold;
+text-align: center;
+padding: 15px;
+font-size: 35px;
+}
+h3{
+text-align: center;
+text-size: 30px;
+text-weight: bold;
+}
+div{
+height: 30%;
+width: 24.2%;
+float:left;
+background-color: navy;
+border: 4px solid navy;
+color: white;
+margin-top: 10px;
+}
+.zodiacpic{
+height: 80%;
+width: 99.3%;
+float:left;
+}
+a{
+color: cyan;
+text-decoration: none;
+font-style: italic;
+font-weight: bold;
+}
+li{
+text-align: center;
+text-decoration: none;
+list-style-type: none;
+}
+section{
+background-color: indigo;
+color: white;
+padding: 10px;
+margin-top: 10px;
+text-align: center;
+font-size: 17px; 
+}
+.tablediv{
+height: 100%;
+width: 99%;
+float: left;
+background-color: orchid;
+border: none;
+color: teal; 
+}
+th{
+border: 2px solid navy;
+background-color: white;
+color: cornflowerBlue;
+font-size: 20px;
+}
+td{
+border: 2px solid navy;
+background-color: white;
+color: teal;
+}
+table{
+width: 99%;
+height: 100%;
+}
+p{
+margin: 20px;
+font-size: 20px;
+color: navy;
+}
+.ptdiv1{
+height: 70%;
+width: 49%;
+float: left;
+color: black;
+background-color: white;
+}
+.ptdiv2{
+height: 70%;
+width: 49%;
+float: right;
+color: black;
+background-color: white;
+}
+.ptsection{
+background-color: orchid;
+padding: 5px;
+border: 1px solid white;
+}
+.contactsec{
+background-color: white;
+font-weight: Bold;
+font-style: italic;
+color: navy;
+padding: 10px;
+margin-top: 8px;
+text-align: center;
+font-size: 25px;
+border: 5px solid navy;
+}
+footer{
+margin-top: 10%;
+padding: 14px;
+text-align: center;
+font-style: italic;
+background-color: orchid;
+color: white;
+}
+.eventdiv{
+margin-top: 2%;
+height: 80%;
+width: 35%;
+float: left;
+background-color: white;
+border:3px solid orchid;
+color: navy;
+padding: 6px;
+font-size: 15px;
+background-color:rgb(255, 255, 255, 0);
+}
+
+
+
